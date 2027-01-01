@@ -1,7 +1,5 @@
 # Ramya Sree
 
-MERN Stack Developer | ServiceNow Developer
-
 I'm a Computer Science undergraduate interested in building web applications, intelligent solutions, and workflow automation.
 
 ### Technical Skills
